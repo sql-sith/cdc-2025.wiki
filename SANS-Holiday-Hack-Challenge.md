@@ -4,7 +4,7 @@ This is a voluntary, extracurricular activity designed to be both fun and educat
 
 ---
 
-The SANS Holiday Hack Challenge 2024 is live! SANS, a leading institute for security education, releases this event annually.
+The [SANS Holiday Hack Challenge 2024](https://www.sans.org/mlp/holiday-hack-challenge-2024) is live! SANS, a leading institute for security education, releases this event annually.
 
 There are four separate challenges: Prologue, Act 1, Act 2, and Act 3. Each challenge has an Easy mode and a Harder mode, with the Prologue already live as of November 7. Participants can share or livestream their solutions one week after each challenge goes live.
 
