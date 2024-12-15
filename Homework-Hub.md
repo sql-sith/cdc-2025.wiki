@@ -4,7 +4,7 @@ Each link below will take you to a page where an individual homework assignment 
 
 After you create that page, put your homework responses there. You can edit the page as many times as you like. You can use code blocks, links to videos,*  plain text, or whatever format you think communicates your work most clearly.
 
-###### _*Please don't put videos directly in the Wiki, as there are hard and soft quotas on the size of a GitHub Wiki. They are not intended to store large files directly. One alternative is to host them on whatever cloud drive you have access to (Google Drive, OneDrive, DropBox, etc.) and share those files. Thanks._
+>_*Please don't put videos directly in the Wiki, as there are hard and soft quotas on the size of a GitHub Wiki. They are not intended to store large files directly. One alternative is to host them on whatever cloud drive you have access to (Google Drive, OneDrive, DropBox, etc.) and share those files. Thanks._
 
 ## Homework assignments
 
