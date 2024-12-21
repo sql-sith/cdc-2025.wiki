@@ -1,3 +1,5 @@
+## _this page is a work in progress
+
 ###### _Note: Do NOT change the document's title (`homework chris 20241214` in this example). Document titles serve as links in the Wiki._
 
 Here are my answers to the homework assigned on ~2024-12-14~ 2024-12-21 and due on ~2024-12-21~ 2024-12-28. I started with two clean instances of Ubuntu, one named `canton` (my OpenSSH Server) and the other named `taipei` (the OpenSSH Client).
