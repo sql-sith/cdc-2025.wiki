@@ -24,20 +24,20 @@ Under [Preservations](#preservations):
 
 ## The List
 
-| Server Name | hostname            | IP                    | Owner    | Type (OS or usage of the IP)|
-| ----------- | ------------------- | --------------------- | -------- | --------------------------- |
-| dc1         | `dc1`               | `51`                  | Tristan  | Windows Server 2022         |
-| dc2         | `dc2`               | `52`                  | Tristan  | Windows Server 2022         |
-| dm1         | `dm1`               | `53`                  | Tristan  | Ubuntu Server               |
-| client      | `client`            | `dhcp`                | Tristan  | Ubuntu Client               |
-| ?           | splash              | `55`                  | Henry    | Ubuntu VM                   |
-| ?           | `iuab-cookie`       | `69`                  | Isaac    | Ubuntu VM                   |
-| ?           | `michaelubuntu`     | `113`                 | Michael  | Ubuntu VM                   |
-| ?           | `thisonebetterwork` | `123`                 | Aksel    | Ubuntu VM                   |
-| ?           | !Tristian's DHCP    | `200` through `253`   | Tristan  | DHCP Reserved               |
-| ?           | `bob-the-computer`  | ?                     | Dan      | Ubuntu VM                   |
-| @Router     | ?                   | `254`                 | Iseage2  | The Router/Default Gateway  |
-| @Proxy Out  | ?                   | `199.100.16.100:3128` | Iseage2  | Access to the WorldWide Web |
+| Server Name               | hostname            | IP                    | Owner    | Type (OS or usage of the IP)|
+| ------------------------- | ------------------- | --------------------- | -------- | --------------------------- |
+| dc1                       | `dc1`               | `51`                  | Tristan  | Windows Server 2022         |
+| dc2                       | `dc2`               | `52`                  | Tristan  | Windows Server 2022         |
+| dm1                       | `dm1`               | `53`                  | Tristan  | Ubuntu Server               |
+| client                    | `client`            | `dhcp`                | Tristan  | Ubuntu Client               |
+| ?                         | splash              | `55`                  | Henry    | Ubuntu VM                   |
+| ?                         | `iuab-cookie`       | `69`                  | Isaac    | Ubuntu VM                   |
+| ?                         | `michaelubuntu`     | `113`                 | Michael  | Ubuntu VM                   |
+| AR_Hdst-Ubuntu00S:General | `thisonebetterwork` | `123`                 | Aksel    | Ubuntu VM                   |
+| ?                         | !Tristian's DHCP    | `200` through `253`   | Tristan  | DHCP Reserved               |
+| ?                         | `bob-the-computer`  | ?                     | Dan      | Ubuntu VM                   |
+| @Router                   | ?                   | `254`                 | Iseage2  | The Router/Default Gateway  |
+| @Proxy Out                | ?                   | `199.100.16.100:3128` | Iseage2  | Access to the WorldWide Web |
 
 ## Preservations
 
