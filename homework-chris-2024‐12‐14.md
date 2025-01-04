@@ -76,9 +76,12 @@ Now try logging into the machine, with:   "ssh 'canton-chris@canton.area51.netwo
 and check to make sure that only the key(s) you wanted were added.
 ```
 
+## Step 4: Connect!
+
+Now we are ready to use our keypair to connect to the SSH server (`canton`, in my case) from the SSH client (`taipei`).
 ### Explicitly Specifying the Keypair (Identity File)
 
-Since I have deliberately used a nonstandard keyname, the suggested ssh command won't work. Instead, we need to provide the location of our _private_ key file corresponding to the public key we put on the SSH server.
+Since I have deliberately used a nonstandard keyname, the suggested ssh command won't be able to find it automatically. Instead, we need to provide the location of our _private_ key file corresponding to the public key we put on the SSH server.
 
 ```bash
 taipei-chris@taipei:~$ # try to connect without specifying identity file:
