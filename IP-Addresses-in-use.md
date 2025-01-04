@@ -26,9 +26,10 @@ Under [Preservations](#preservations):
 
 | Server Name               | hostname            | IP                    | Owner    | Type (OS or usage of the IP)|
 | ------------------------- | ------------------- | --------------------- | -------- | --------------------------- |
-| dc1                       | `dc1`               | `51`                  | Tristan  | Windows Server 2022         |
-| dc2                       | `dc2`               | `52`                  | Tristan  | Windows Server 2022         |
-| dm1                       | `dm1`               | `53`                  | Tristan  | Ubuntu Server               |
+| dc1                       | `dc1`               | `50`                  | Tristan  | Windows Server 2022         |
+| dc2                       | `dc2`               | `51`                  | Tristan  | Windows Server 2022         |
+| dm1                       | `dm1`               | `52`                  | Tristan  | Ubuntu Server               |
+| dm2                       | `dm1`               | `53`                  | Tristan  | Ubuntu Server               |
 | client                    | `client`            | `dhcp`                | Tristan  | Ubuntu Client               |
 | ?                         | splash              | `55`                  | Henry    | Ubuntu VM                   |
 | ?                         | `iuab-cookie`       | `69`                  | Isaac    | Ubuntu VM                   |
