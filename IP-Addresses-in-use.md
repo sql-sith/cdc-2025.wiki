@@ -35,7 +35,7 @@ Under [Preservations](#preservations):
 | client                      | `client`            | `dhcp`                | Tristan  | Ubuntu Client               |
 | ?                           | splash              | `55`                  | Henry    | Ubuntu VM                   |
 | ?                           | `iuab-cookie`       | `69`                  | Isaac    | Ubuntu VM                   |
-| ?                           | `michaelubuntu`     | `113`                 | Michael  | Ubuntu VM                   |
+| MichaelUbuntuLike8Now       | `michaelubuntu8`    | `113`                 | Michael  | Ubuntu VM                   |
 | ?                           | !Tristian's DHCP    | `200` through `253`   | Tristan  | DHCP Reserved               |
 | ?                           | `bob-the-computer`  | ?                     | Dan      | Ubuntu VM                   |
 | @Router                     | ?                   | `254`                 | Iseage2  | The Router/Default Gateway  |
