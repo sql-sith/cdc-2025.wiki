@@ -35,7 +35,7 @@ Under [Preservations](#preservations):
 | client                        | `client`            | `dhcp`                | Tristan  | Ubuntu Client               |
 | ?                             | splash              | `55`                  | Henry    | Ubuntu VM                   |
 | ?                             | `iuab-cookie`       | `69`                  | Isaac    | Ubuntu VM                   |
-| toothless-gator-windows-dc-01 | `tgwin-dc-01`       | `70`                  | Chris    | Windows Server 2022         |
+| toothless-gator-windows-dc-01 | `tgwin-dc01`        | `70`                  | Chris    | Windows Server 2022         |
 | toothless-gator-windows-dc-01 | `!tgwin dhcp`       | `71-80`               | Chris    | DHCP pool for tgwin domain  |
 | MichaelUbuntuLike8Now         | `michaelubuntu8`    | `113`                 | Michael  | Ubuntu VM                   |
 | ?                             | !Tristian's DHCP    | `200` through `253`   | Tristan  | DHCP Reserved               |
